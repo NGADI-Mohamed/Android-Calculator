@@ -1,8 +1,8 @@
 # 🚀 Calculatrice Android Studio
 
-## 🌐 Live Demo
+## 📥 Download APK
 
-🚀 [View Live Website] coming...
+[⬇️ Download Calculator APK](https://github.com/NGADI-Mohamed/Android-Calculator/releases/download/v1.0.0/calculator-app-NGADI.apk)
 
 ## 📸 Screenshots
 
